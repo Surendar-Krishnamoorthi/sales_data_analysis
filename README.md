@@ -1,4 +1,4 @@
-# Sales Report & MIS Analysis (2021)
+# Sales Report & MIS Analysis
 
 [![GitHub Repo](https://shields.io)](https://github.com/Surendar-Krishnamoorthi/sales_data_analysis)
 [![File](https://shields.io)](https://github.com)
